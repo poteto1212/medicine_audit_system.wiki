@@ -1,10 +1,15 @@
 # クエリ検索の基本
-1. entity
+### 1. entity
+
 データベースの構造に特化した層
-2. Repository
+
+### 2. Repository
+
 データベースアクセスに特化した層
 通信担当
-3. Service
+
+### 3. Service
+
 ビジネスルール担当
 
 # 
