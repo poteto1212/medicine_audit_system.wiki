@@ -16,3 +16,10 @@
 ![image](https://user-images.githubusercontent.com/79962572/160983983-0980dffc-c4ba-4e20-83c8-34715e228668.png)
 
 # カスタムクエリ
+```
+@Repository
+public interface TestuserRepository extends JpaRepository<Testuser,Integer> {
+    @Query("select u from Testuser u where u.id = :id")
+    List<Testuser> select_user_name(@Param("id") int id);
+}
+```
