@@ -23,3 +23,5 @@ public interface TestuserRepository extends JpaRepository<Testuser,Integer> {
     List<Testuser> select_user_name(@Param("id") int id);
 }
 ```
+
+@Queryの引数にJPQL(sql類似の言語)を書く
