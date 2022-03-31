@@ -12,4 +12,7 @@
 
 ビジネスルール担当
 
-# 
+#　イメージ図
+![image](https://user-images.githubusercontent.com/79962572/160983983-0980dffc-c4ba-4e20-83c8-34715e228668.png)
+
+# カスタムクエリ
