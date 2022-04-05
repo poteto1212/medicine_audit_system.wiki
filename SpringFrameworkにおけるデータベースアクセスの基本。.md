@@ -25,3 +25,7 @@ public interface TestuserRepository extends JpaRepository<Testuser,Integer> {
 ```
 
 @Queryの引数にJPQL(sql類似の言語)を書く
+
+
+# 関連したissue
+https://github.com/poteto1212/medicine_audit_system/issues/16
